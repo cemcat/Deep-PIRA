@@ -1,0 +1,39 @@
+name: deep-pira-env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+    # Lightning Fabric imports pkg_resources, which was removed from newer setuptools releases.
+  - setuptools<81
+  # Matched pair for the repository's 2D EfficientNet code; CUDA build for Linux/NVIDIA.
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - pytorch-cuda=11.8
+  # The source uses np.Inf, which was removed in NumPy 2.
+  - numpy=1.26.4
+  - pandas
+  - scipy=1.13.1
+  - pyyaml
+  - tqdm
+  - psutil
+  - nibabel
+  - lifelines
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - pytorch-lightning=1.9.5
+  - torchmetrics=0.11.4
+  - pip
+  - pip:
+      - monai==1.2.0
+      - pycox==0.3.0
+      - torchtuples==0.2.2
+      - torchsummary==1.5.1
+      - sklearn-pandas==2.2.0
+      - torch-lr-finder==0.2.2
+      - captum
+      - shap
+      - scikit-image
