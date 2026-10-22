@@ -1,0 +1,28 @@
+# experiment params
+n_folds: 5 #3 #8
+base_out: pirav4un0_25d12 # pira5_2d_64_eff # pira_fst pira_32
+fold_base: /home/research/Documents/survival_models/foldv4_pira #proves
+log_name: UnqSurv_PIRA_190123
+add_clin: False #True
+
+# data params
+ps: [144, 184, 152]
+center: [99, 117, 95]
+bs: 64
+step: 1 #2
+slcs: 40 #120 # 90
+cls_rate: 1 #3
+
+# network params
+n_ch: 2
+n_cls: 11 #27 #20 # 14
+n_intervals: 12 #28 # 21 15
+dims: 2.5 # 3 2.5
+
+# training params
+device: 'cuda'
+epochs: 200
+lr: 0.000001
+patience: 10
+shuffle: True
+weights: [10, 5] #
